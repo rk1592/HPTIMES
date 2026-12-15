@@ -1,0 +1,464 @@
+{
+  "site": {
+    "title": "Harvest Park Press",
+    "tagline": "The student newspaper of Harvest Park",
+    "school": "Harvest Park Middle School",
+    "issue": "Issue 15",
+    "issueDate": "November 2026",
+    "description": "School news, sports coverage and interviews from the Harvest Park Newspaper Club. Written by students, for students, families and staff.",
+    "footerNote": "Written, photographed and laid out by Harvest Park students.",
+    "copyright": "© 2026 Harvest Park Newspaper Club"
+  },
+  "nav": {
+    "items": [
+      {
+        "label": "Home",
+        "href": "#/"
+      },
+      {
+        "label": "School News",
+        "href": "#/school-news"
+      },
+      {
+        "label": "Sports",
+        "href": "#/sports"
+      },
+      {
+        "label": "Interviews",
+        "href": "#/interviews"
+      },
+      {
+        "label": "Events",
+        "href": "#/events"
+      },
+      {
+        "label": "Staff",
+        "href": "#/staff"
+      },
+      {
+        "label": "Join",
+        "href": "#/join"
+      }
+    ]
+  },
+  "home": {
+    "leadLabel": "Lead story",
+    "leadStoryId": "6b124c7676a51ca66f5021b9",
+    "wire": {
+      "title": "The Wire",
+      "issue": "Issue 15",
+      "storyIds": [
+        "6b124c7676a51ca66f5021b8",
+        "6b124c7676a51ca66f5021ba",
+        "6b124c7676a51ca66f5021bb",
+        "6b124c7676a51ca66f5021bc"
+      ]
+    },
+    "newsEyebrow": "On campus",
+    "newsTitle": "School news & events",
+    "newsAllLabel": "All news",
+    "sportsEyebrow": "Under the lights",
+    "sportsTitle": "Sports",
+    "sportsAllLabel": "All sports",
+    "interviewsEyebrow": "The spotlight",
+    "interviewsTitle": "Teacher & student interviews",
+    "interviewsAllLabel": "All interviews",
+    "interviewsLinkLabel": "Read the interview",
+    "staffEyebrow": "Who writes the paper",
+    "staffTitle": "Meet the staff",
+    "staffAllLabel": "All staff",
+    "joinEyebrow": "Join the club",
+    "joinTitle": "Write for the Press",
+    "joinBody": "No experience needed. Come to a Thursday meeting, bring one idea, and leave with an assignment and a byline.",
+    "joinLabel": "Sign up",
+    "leadReadLabel": "Read the story"
+  },
+  "sections": [
+    {
+      "id": "school-news",
+      "label": "School News",
+      "eyebrow": "On campus",
+      "title": "School News & Events",
+      "standfirst": "What is changing at Harvest Park, reported by the students who sit in the meetings. Schedule changes, building news and the decisions that reach the classroom.",
+      "latestLabel": "Latest"
+    },
+    {
+      "id": "sports",
+      "label": "Sports",
+      "eyebrow": "",
+      "title": "Sports",
+      "standfirst": "Game stories, season coverage and athlete interviews from the Harvest Park Newspaper Club.",
+      "latestLabel": "Latest"
+    },
+    {
+      "id": "interviews",
+      "label": "Interviews",
+      "eyebrow": "",
+      "title": "Interviews",
+      "standfirst": "Long-form interviews with Harvest Park teachers and students, from the Newspaper Club.",
+      "latestLabel": "Latest"
+    }
+  ],
+  "stories": [
+    {
+      "id": "6b124c7676a51ca66f5021b9",
+      "section": "interviews",
+      "title": "Opening of the Harvest Park Newspaper Club website",
+      "dek": "The science teacher who has survived four principals, two building renovations and roughly 3,000 pairs of safety goggles.",
+      "date": "Nov 27, 2026",
+      "sortDate": "2026-11-27",
+      "author": "Maya Chen",
+      "authorGrade": "8th grade",
+      "readTime": "6 min read",
+      "heroImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1600&q=80",
+      "heroAlt": "A teacher standing in a science classroom",
+      "body": [
+        {
+          "type": "p",
+          "text": "Mr. Delgado has taught science at Harvest Park since 2006. He has a drawer of confiscated fidget spinners, a laminated periodic table signed by every graduating class since 2009, and a strong opinion about the new lab benches."
+        },
+        {
+          "type": "p",
+          "text": "\"The lab is the only room in the building where being wrong is part of the assignment,\" he said. \"You mix two things, it turns an unexpected color, and now you have a question. That is the whole job.\""
+        },
+        {
+          "type": "p",
+          "text": "He plans to retire in 2029, which he says gives him three more graduating classes and one more chance to convince the school to buy better beakers."
+        },
+        {
+          "type": "quote",
+          "text": "“The lab is the only room in the building where being wrong is part of the assignment.”"
+        }
+      ]
+    },
+    {
+      "id": "6b124c7676a51ca66f5021b8",
+      "section": "school-news",
+      "title": "Harvest Park Opens the Learning Commons",
+      "dek": "Two years of fundraising, one very large ribbon, and a library that now stays open long after the last bell.",
+      "date": "Nov 24, 2026",
+      "sortDate": "2026-11-24",
+      "author": "Maya Chen",
+      "authorGrade": "8th grade",
+      "readTime": "4 min read",
+      "heroImage": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1600&q=80",
+      "heroAlt": "Library shelves and reading tables",
+      "body": [
+        {
+          "type": "p",
+          "text": "The doors to the new Learning Commons opened at 7:40 on a Monday morning, and by 7:45 there were already thirty students inside, most of them not entirely sure where to sit. The room that used to be a storage corridor now holds long tables, soft chairs, three whiteboard walls and a hot chocolate cart run by the hospitality class."
+        },
+        {
+          "type": "p",
+          "text": "The project started two years ago as a one-page proposal from student council, which asked for a quiet space that stayed open past 3 p.m. The money came from a book sale, a silent auction and a grant written by two eighth graders who had never written a grant before."
+        },
+        {
+          "type": "p",
+          "text": "Principal Alvarez cut the ribbon with a pair of safety scissors borrowed from the art room. \"We wanted a room that felt like it belonged to students,\" she said, \"not a room we were allowed to visit.\" The Commons is open until 5 p.m. on weekdays and staffed by student volunteers."
+        },
+        {
+          "type": "quote",
+          "text": "“We wanted a room that felt like it belonged to students, not a room we were allowed to visit.”"
+        }
+      ]
+    },
+    {
+      "id": "6b124c7676a51ca66f5021ba",
+      "section": "sports",
+      "title": "Sports",
+      "dek": "A fourth-quarter stand, a very loud student section and the first home playoff game in six years.",
+      "date": "Nov 21, 2026",
+      "sortDate": "2026-11-21",
+      "author": "Jordan Ellis",
+      "authorGrade": "8th grade",
+      "readTime": "3 min read",
+      "heroImage": "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1600&q=80",
+      "heroAlt": "American football players lined up under stadium lights",
+      "body": [
+        {
+          "type": "p",
+          "text": "With 2:14 left and the season on the line, the Harvest Park defense stopped a fourth-and-two at its own 38-yard line. The offense ran out the clock, the student section emptied onto the track, and the football team earned its first home playoff game since 2020."
+        },
+        {
+          "type": "p",
+          "text": "\"Nobody on that sideline thought we were done,\" team captain Theo Marsh said after the game. \"We practiced that exact situation every Thursday since August.\""
+        },
+        {
+          "type": "p",
+          "text": "The playoff game is scheduled for Friday at 7 p.m. on the main field. The newspaper club will be covering it live from the press box."
+        },
+        {
+          "type": "quote",
+          "text": "“Nobody on that sideline thought we were done.”"
+        }
+      ]
+    },
+    {
+      "id": "6b124c7676a51ca66f5021bb",
+      "section": "interviews",
+      "title": "Sofia Ruiz on Finding Her Voice",
+      "dek": "The student council president on debate club, a failed first speech and the microphone she still keeps in her backpack.",
+      "date": "Nov 20, 2026",
+      "sortDate": "2026-11-20",
+      "author": "Devon Park",
+      "authorGrade": "7th grade",
+      "readTime": "5 min read",
+      "heroImage": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1600&q=80",
+      "heroAlt": "Portrait of a student",
+      "body": [
+        {
+          "type": "p",
+          "text": "Sofia Ruiz keeps a small, slightly dented microphone in the front pocket of her backpack. She bought it for eight dollars at a garage sale in fifth grade, before she had any reason to believe she would use it."
+        },
+        {
+          "type": "p",
+          "text": "\"The first time I spoke in front of the school, my voice did something I did not know it could do,\" she said. \"It cracked, and then it kept going. That was the useful part.\""
+        },
+        {
+          "type": "p",
+          "text": "As student council president she has pushed for later start times, a second water fountain by the gym and a monthly open-mic lunch. All three are in progress."
+        },
+        {
+          "type": "quote",
+          "text": "“The first time I spoke in front of the school, my voice did something I did not know it could do.”"
+        }
+      ]
+    },
+    {
+      "id": "6b124c7676a51ca66f5021bc",
+      "section": "school-news",
+      "title": "Finals Week Schedule Shifts Start Times",
+      "dek": "Exams now begin at 8:45, buses will run on a late-start schedule, and the library adds evening hours.",
+      "date": "Nov 18, 2026",
+      "sortDate": "2026-11-18",
+      "author": "Devon Park",
+      "authorGrade": "7th grade",
+      "readTime": "2 min read",
+      "heroImage": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1600&q=80",
+      "heroAlt": "Students working at desks in a classroom",
+      "body": [
+        {
+          "type": "p",
+          "text": "Finals week will start 45 minutes later this December, following a schedule change approved by the academic council last month. Buses will run on the late-start schedule and the library will stay open until 6 p.m. on exam days."
+        },
+        {
+          "type": "p",
+          "text": "The change came from a survey of 600 students, most of whom asked for more time to review in the morning. Teachers will hold optional review sessions in the hour before each exam."
+        },
+        {
+          "type": "p",
+          "text": "The full exam calendar is posted outside the main office and on the school website."
+        },
+        {
+          "type": "quote",
+          "text": "“The change came from a survey of 600 students.”"
+        }
+      ]
+    },
+    {
+      "id": "6b124c7676a51ca66f5021bd",
+      "section": "sports",
+      "title": "Volleyball's Five-Set Comeback",
+      "dek": "Down two sets, the team won three straight and a conference title with it.",
+      "date": "Nov 15, 2026",
+      "sortDate": "2026-11-15",
+      "author": "Aisha Bell",
+      "authorGrade": "7th grade",
+      "readTime": "3 min read",
+      "heroImage": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1600&q=80",
+      "heroAlt": "Volleyball players on an indoor court",
+      "body": [
+        {
+          "type": "p",
+          "text": "Two sets down in a gym that had gone very quiet, the Harvest Park volleyball team changed one thing: it stopped playing safe. The team won the next three sets 25-22, 25-19 and 15-11 to take the conference title."
+        },
+        {
+          "type": "p",
+          "text": "\"We stopped playing not to lose and started playing to finish it,\" coach Ramirez said."
+        },
+        {
+          "type": "p",
+          "text": "The team finishes the regular season at home on Thursday. Eighth graders will be recognized before the first serve."
+        },
+        {
+          "type": "quote",
+          "text": "“We stopped playing not to lose and started playing to finish it.”"
+        }
+      ]
+    },
+    {
+      "id": "6b124c7676a51ca66f5021be",
+      "section": "school-news",
+      "title": "Late Bus Route Added After Winter Break",
+      "dek": "A second activity bus will run at 5:15 p.m., covering the north side of town.",
+      "date": "Nov 10, 2026",
+      "sortDate": "2026-11-10",
+      "author": "Priya Raman",
+      "authorGrade": "8th grade",
+      "readTime": "2 min read",
+      "heroImage": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1600&q=80",
+      "heroAlt": "School building exterior",
+      "body": [
+        {
+          "type": "p",
+          "text": "Starting in January, a second activity bus will leave campus at 5:15 p.m. and cover the north side of town, the transportation office confirmed this week. The route was added after students in after-school programs reported missing practices to catch the only late bus."
+        },
+        {
+          "type": "p",
+          "text": "\"Students who stay for practice should not have to choose between the team and a ride home,\" activities director Ms. Osei said."
+        },
+        {
+          "type": "p",
+          "text": "The route map will be posted in the main office and the Learning Commons before winter break."
+        },
+        {
+          "type": "quote",
+          "text": "“Students who stay for practice should not have to choose between the team and a ride home.”"
+        }
+      ]
+    },
+    {
+      "id": "6b124c7676a51ca66f5021bf",
+      "section": "sports",
+      "title": "Cross Country's Quiet Captain",
+      "dek": "She never gives a pre-race speech. She just runs the first mile faster than anyone expects.",
+      "date": "Nov 6, 2026",
+      "sortDate": "2026-11-06",
+      "author": "Sam Okafor",
+      "authorGrade": "6th grade",
+      "readTime": "4 min read",
+      "heroImage": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=80",
+      "heroAlt": "Runners competing on a cross country course",
+      "body": [
+        {
+          "type": "p",
+          "text": "Cross country captain Nadia Haddad does not give speeches. Before every race she ties her shoes, walks to the start line and says one word to each teammate. Nobody will repeat what the word is."
+        },
+        {
+          "type": "p",
+          "text": "\"I do my talking in the second mile,\" she said."
+        },
+        {
+          "type": "p",
+          "text": "She finished fourth at the regional meet, the best result for a Harvest Park runner in a decade, and will run at the state qualifier on Saturday."
+        },
+        {
+          "type": "quote",
+          "text": "“I do my talking in the second mile.”"
+        }
+      ]
+    }
+  ],
+  "staff": {
+    "eyebrow": "Who writes the paper",
+    "title": "Meet the Staff",
+    "intro": "Every story in the paper is reported, written, photographed and laid out by Harvest Park students. These are this year's editors.",
+    "slotSuffix": "of 28 staff slots filled",
+    "members": [
+      {
+        "name": "Irvan Sairam",
+        "role": "Chief Editors"
+      },
+      {
+        "name": "Mrs. Galliano",
+        "role": "Club Advisor"
+      },
+      {
+        "name": "Saanvi Gupta",
+        "role": "President"
+      },
+      {
+        "name": "Rithvik Bijoy",
+        "role": "Vice President"
+      },
+      {
+        "name": "Grayson Bowman",
+        "role": "Vice President"
+      }
+    ],
+    "ctaTitle": "New writers are always welcome",
+    "ctaBody": "You do not need experience, a portfolio or a camera. Come to a Thursday meeting in Room 214, bring one idea, and you will leave with an assignment.",
+    "ctaLabel": "Sign up to join"
+  },
+  "events": {
+    "eyebrow": "On the calendar",
+    "title": "Upcoming Events",
+    "intro": "Club meetings, coverage assignments and print days. Meetings are open to every Harvest Park student, and new writers can join at any one of them.",
+    "emptyText": "No dates on the calendar right now. Check back after the next meeting.",
+    "items": []
+  },
+  "join": {
+    "eyebrow": "Become a member",
+    "title": "Write for the Press",
+    "intro": "The newspaper club is open to every Harvest Park student, from 6th grade up. You do not need experience, a portfolio or a camera. You need one idea and a Thursday afternoon.",
+    "facts": [
+      {
+        "label": "When",
+        "value": "Thursdays, 3:30 PM, until the late bus at 4:45."
+      },
+      {
+        "label": "Where",
+        "value": "Room 214, down the hall from the library."
+      },
+      {
+        "label": "Bring",
+        "value": "One story idea. That is the whole list."
+      },
+      {
+        "label": "Questions",
+        "value": "harvestparkpress@example.com"
+      }
+    ],
+    "formTitle": "Sign-up form",
+    "formNote": "An editor reads every sign-up and replies before the next meeting.",
+    "fields": {
+      "name": "Your name",
+      "grade": "Grade",
+      "email": "Email",
+      "idea": "One story idea"
+    },
+    "submitLabel": "Send sign-up",
+    "successMessage": "Thanks — an editor will reply before the next meeting.",
+    "demoNote": "This is a static copy of the site, so the form does not send anything. Email harvestparkpress@example.com to sign up for real."
+  },
+  "footer": {
+    "columns": [
+      {
+        "title": "Sections",
+        "links": [
+          {
+            "label": "School News",
+            "href": "#/school-news"
+          },
+          {
+            "label": "Sports",
+            "href": "#/sports"
+          },
+          {
+            "label": "Interviews",
+            "href": "#/interviews"
+          }
+        ]
+      },
+      {
+        "title": "The paper",
+        "links": [
+          {
+            "label": "Events",
+            "href": "#/events"
+          },
+          {
+            "label": "Staff",
+            "href": "#/staff"
+          },
+          {
+            "label": "Join",
+            "href": "#/join"
+          }
+        ]
+      }
+    ],
+    "issueTitle": "The issue",
+    "builtLine": "Built by the Newspaper Club · Room 214"
+  }
+}
